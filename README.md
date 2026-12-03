@@ -4,7 +4,7 @@
 <!-- Typing animation -->
 <div align="center">
   <a href="https://github.com/joel-sujo">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&weight=700&size=21&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=CS+Student+%40+MITS+Kochi;Python+%7C+C%2B%2B+%7C+Cloud+%7C+Agentic+AI;Building+Smart+Systems+%26+Next-Gen+Tech" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&weight=700&size=21&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=CS+Student+%40+MITS+Kochi;Python+%7C+C%2B%2B+%7C+Cloud+%7C+Agentic+AI" alt="Typing SVG" />
   </a>
 </div>
 
@@ -43,13 +43,8 @@
 ## 🛠️ Tech & Interests
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,git,github,gitlab" alt="Skills" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Cloud%20Compute-38BDF8?style=flat-square" alt="Cloud Compute" />
-  <img src="https://img.shields.io/badge/Agentic%20Workflows-8B5CF6?style=flat-square" alt="Agentic Workflows" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-F472B6?style=flat-square" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
 ---
@@ -61,15 +56,6 @@
 | **Antartica** | HTML | [antartica0000/antartica](https://github.com/antartica0000/antartica) |
 | **Train Ticket Booking App** | Python | [TRAIN-TICKET-BOOKING-APP](https://github.com/joel-sujo/TRAIN-TICKET-BOOKING-APP) |
 | **Projects** | JavaScript | [joel-sujo/projects](https://github.com/joel-sujo/projects) |
-
----
-
-## 📊 GitHub Snapshot
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=joel-sujo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joel-sujo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-</p>
 
 ---
 
