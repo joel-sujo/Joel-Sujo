@@ -55,7 +55,7 @@
 | :-- | :-- | :-- |
 | **Antartica** | HTML | [antartica0000/antartica](https://github.com/antartica0000/antartica) |
 | **Train Ticket Booking App** | Python | [TRAIN-TICKET-BOOKING-APP](https://github.com/joel-sujo/TRAIN-TICKET-BOOKING-APP) |
-| **TallyGrid App** | Android App | [TallyGrid/app](https://github.com/TallyGrid/app) |
+| **TallyGrid App** | Android and HTML| [TallyGrid/app](https://github.com/TallyGrid/app) |
 
 ---
 
