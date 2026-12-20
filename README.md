@@ -53,9 +53,8 @@
 
 | Project | Stack | Link |
 | :-- | :-- | :-- |
-| **Antartica** | HTML | [antartica0000/antartica](https://github.com/antartica0000/antartica) |
-| **Train Ticket Booking App** | Python | [TRAIN-TICKET-BOOKING-APP](https://github.com/joel-sujo/TRAIN-TICKET-BOOKING-APP) |
 | **Secfactor** | WebApp | [secfactor](https://github.com/joel-sujo/secfactor) |
+| **Train Ticket Booking App** | Python | [TRAIN-TICKET-BOOKING-APP](https://github.com/joel-sujo/TRAIN-TICKET-BOOKING-APP) |
 
 ---
 
