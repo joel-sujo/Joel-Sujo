@@ -17,6 +17,7 @@
   <a href="https://leetcode.com/u/joelsujo/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://gitlab.com/joelsujo"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
   <a href="https://github.com/joel-sujo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:joel.sujov2@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -55,7 +56,26 @@
 | :-- | :-- | :-- |
 | **Antartica** | HTML | [antartica0000/antartica](https://github.com/antartica0000/antartica) |
 | **Train Ticket Booking App** | Python | [TRAIN-TICKET-BOOKING-APP](https://github.com/joel-sujo/TRAIN-TICKET-BOOKING-APP) |
-| **TallyGrid App** | Android and HTML| [TallyGrid/app](https://github.com/TallyGrid/app) |
+| **TallyGrid App** | Android and HTML | [TallyGrid/app](https://github.com/TallyGrid/app) |
+
+---
+
+## 📬 Contact
+
+<table>
+  <tr>
+    <td>✉️ <b>Email</b></td>
+    <td><a href="mailto:joel.sujov2@gmail.com">joel.sujov2@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td>💼 <b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/joel-sujo-10390a418/">joel-sujo-10390a418</a></td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Resume</b></td>
+    <td><a href="https://joel-sujo.github.io/resume/">joel-sujo.github.io/resume</a></td>
+  </tr>
+</table>
 
 ---
 
