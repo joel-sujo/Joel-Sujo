@@ -67,7 +67,7 @@
   </tr>
   <tr>
     <td>💼 <b>LinkedIn</b></td>
-    <td><a href="https://www.linkedin.com/in/joel-sujo-10390a418/">Joel Sujo</a></td>
+    <td><a href="https://www.linkedin.com/in/joel-sujo/">Joel Sujo</a></td>
   </tr>
 </table>
 
